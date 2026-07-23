@@ -1,19 +1,17 @@
 [
   {
-    "name": "Request Live Signal",
+    "name": "Request Live Signal delivers a signal",
     "steps": [
       {
+        "send": { "callback": "request_signal" },
         "expect": [
           {
             "method": "sendMessage",
             "payload": {
-              "text": "Submit a signal request and receive next available signal"
+              "text": "📈 XAUUSD BUY Signal\n\nEntry: $2347.65\nStop Loss: $2340.61 (7.04)\nTake Profit: $2357.04 (9.39)\nTimeframe: 5M\n\nAnalysis: Price bounced off 20-period EMA support with bullish RSI divergence\n\nSignal ID: sig-1"
             }
           }
-        ],
-        "send": {
-          "callback": "request_signal"
-        }
+        ]
       }
     ]
   }
